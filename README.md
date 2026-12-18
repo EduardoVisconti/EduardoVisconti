@@ -30,12 +30,12 @@ frontend (Next.js 16, React 19, TypeScript): I redesigned the whole interface on
 fixed a streaming race that lost or merged up to 75% of agent replies, and wrote the MCP
 server that lets its agents search for deeds.
 
-**Forja** · [app.forjahybrid.com](https://app.forjahybrid.com) · [case study](https://github.com/EduardoVisconti/forja-case-study) · [open TestFlight beta](https://testflight.apple.com/join/bRREz5sS)
+**Brick by Brick** · [getbrickbybrick.com](https://getbrickbybrick.com) · [web app](https://app.getbrickbybrick.com) · [case study](https://github.com/EduardoVisconti/brick-by-brick-case-study)
 
 A training app for people who mix lifting, HYROX, functional work and running: workouts,
 cardio, programs, habits, body weight and progress in one app, with the whole workout on one
 screen like a spreadsheet. The phone holds the data and syncs to Supabase in the background,
-so it works with no connection. Built solo with 5,000+ tests. React Native, Expo, TypeScript.
+so it works with no connection. Built solo, with 1,200+ test files. React Native, Expo, TypeScript.
 
 **ConsciencIA** · client work
 
